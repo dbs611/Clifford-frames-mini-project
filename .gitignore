@@ -21,3 +21,10 @@ cabal.project.local
 cabal.project.local~
 .HTF/
 .ghc.environment.*
+.vscode/*
+!.vscode/settings.json
+!.vscode/qpp.code-snippets
+!.vscode/extensions.json
+**/*/.vscode/
+output/*
+.DS_Store
